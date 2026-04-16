@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Horizon - Jelajahi Dunia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Travel Horizon</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinasi</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow">Travel Inspiring</span>
+        <h1>Jelajahi tempat baru, alami petualangan tak terlupakan.</h1>
+        <p>Temukan destinasi wisata terbaik, paket liburan eksklusif, dan layanan perjalanan yang siap membantu setiap momen perjalananmu.</p>
+        <div class="hero-actions">
+          <a href="destinations.html" class="btn btn-primary">Lihat Destinasi</a>
+          <a href="contact.html" class="btn btn-secondary">Hubungi Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature-card">
+        <h2>Destinasi Populer</h2>
+        <p>Pilih dari ratusan destinasi lokal dan internasional dengan rekomendasi terbaik.</p>
+      </article>
+      <article class="feature-card">
+        <h2>Paket Liburan</h2>
+        <p>Paket lengkap untuk keluarga, pasangan, dan solo traveler dengan pengalaman tanpa repot.</p>
+      </article>
+      <article class="feature-card">
+        <h2>Dukungan 24/7</h2>
+        <p>Tim kami siap membantu kapan saja dengan layanan cepat dan ramah.</p>
+      </article>
+    </section>
+
+    <section class="destinations-preview container">
+      <div class="section-heading">
+        <h2>Destinasi Favorit</h2>
+        <p>Jelajahi beberapa tempat terpopuler pilihan traveler kami.</p>
+      </div>
+      <div class="cards-grid">
+        <article class="destination-card">
+          <div class="card-image image-bali"></div>
+          <div class="card-body">
+            <h3>Bali</h3>
+            <p>Surga tropis dengan pantai indah, budaya kaya, dan suasana santai.</p>
+          </div>
+        </article>
+        <article class="destination-card">
+          <div class="card-image image-jepang"></div>
+          <div class="card-body">
+            <h3>Jepang</h3>
+            <p>Perpaduan tradisi dan teknologi modern di kota-kota penuh energi.</p>
+          </div>
+        </article>
+        <article class="destination-card">
+          <div class="card-image image-hawaii"></div>
+          <div class="card-body">
+            <h3>Hawaii</h3>
+            <p>Oase pantai dengan pemandangan dramatis dan petualangan alam.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-preview container">
+      <div class="section-heading">
+        <h2>Mengapa Memilih Travel Horizon?</h2>
+        <p>Kami membantu merencanakan pengalaman perjalanan yang nyaman, aman, dan tak terlupakan.</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>Perencanaan Mudah</h3>
+          <p>Dari pemesanan tiket hingga rekomendasi hotel, semua bisa disiapkan dengan cepat.</p>
+        </div>
+        <div>
+          <h3>Harga Terjangkau</h3>
+          <p>Kami menawarkan paket terbaik sesuai budget tanpa mengurangi kualitas layanan.</p>
+        </div>
+        <div>
+          <h3>Layanan Personal</h3>
+          <p>Tim kami siap membantu dengan saran perjalanan yang disesuaikan dengan kebutuhanmu.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Travel Horizon &copy; 2026. Siap membawa kamu meraih dunia.</p>
+      <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

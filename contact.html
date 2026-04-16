@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Travel Horizon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Travel Horizon</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinasi</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner contact-banner">
+      <div class="container banner-content">
+        <h1>Contact Us</h1>
+        <p>Butuh bantuan? Hubungi tim Travel Horizon dan kami akan membantu semua kebutuhan perjalananmu.</p>
+      </div>
+    </section>
+
+    <section class="container page-content contact-grid">
+      <div class="contact-details">
+        <h2>Data Kontak</h2>
+        <p>Alamat: Jl. Wisata Bahagia No. 9, Jakarta</p>
+        <p>Telepon: +62 812-3456-7890</p>
+        <p>Email: hello@travelhorizon.id</p>
+        <p>Jam Operasional: Senin - Minggu, 08:00 - 20:00</p>
+      </div>
+      <div class="contact-form">
+        <h2>Kirim Pesan</h2>
+        <form>
+          <label for="name">Nama</label>
+          <input id="name" type="text" placeholder="Nama lengkap" />
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Email kamu" />
+          <label for="message">Pesan</label>
+          <textarea id="message" rows="5" placeholder="Tuliskan pertanyaan atau permintaan paket"></textarea>
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Travel Horizon &copy; 2026. Siap membantu merencanakan petualanganmu.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

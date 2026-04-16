@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Travel Horizon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Travel Horizon</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinasi</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner about-banner">
+      <div class="container banner-content">
+        <h1>Tentang Travel Horizon</h1>
+        <p>Kami hadir untuk membantu kamu menemukan pengalaman perjalanan yang sesuai dengan impian dan kebutuhan.</p>
+      </div>
+    </section>
+
+    <section class="container page-content">
+      <div class="section-heading">
+        <h2>Siapa Kami?</h2>
+        <p>Travel Horizon adalah platform perjalanan yang berfokus pada kemudahan, kenyamanan, dan pengalaman pribadi setiap traveler.</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>Misi Kami</h3>
+          <p>Menyediakan rencana perjalanan lengkap dengan layanan terbaik agar setiap liburan menjadi lebih bermakna.</p>
+        </div>
+        <div>
+          <h3>Visi Kami</h3>
+          <p>Menjadi mitra perjalanan terpercaya yang menjadikan dunia lebih mudah dijelajahi bagi semua orang.</p>
+        </div>
+      </div>
+
+      <div class="testimonials">
+        <h3>Nilai Kami</h3>
+        <ul>
+          <li>Kepercayaan: Memberikan rekomendasi yang jujur dan transparan.</li>
+          <li>Keselamatan: Mengutamakan kenyamanan dan keamanan perjalanan.</li>
+          <li>Inovasi: Selalu mencari cara baru untuk menjadikan perjalanan lebih menyenangkan.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Travel Horizon &copy; 2026. Bergabung dan jelajahi dunia bersama kami.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

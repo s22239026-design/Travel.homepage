@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinasi - Travel Horizon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Travel Horizon</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinasi</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner destination-banner">
+      <div class="container banner-content">
+        <h1>Destinasi Pilihan</h1>
+        <p>Temukan rekomendasi destinasi liburan dengan keindahan alam, budaya, dan petualangan.</p>
+      </div>
+    </section>
+
+    <section class="container page-content destinations-list">
+      <article>
+        <h2>Bali</h2>
+        <p>Menawarkan pantai eksotis, budaya Bali yang unik, dan paket liburan yang cocok untuk keluarga atau pasangan.</p>
+      </article>
+      <article>
+        <h2>Yogyakarta</h2>
+        <p>Destinasi budaya penuh sejarah, wisata candi, kuliner tradisional, dan pengalaman seni lokal.</p>
+      </article>
+      <article>
+        <h2>Tokyo</h2>
+        <p>Kota modern dengan kehidupan malam semarak, teknologi canggih, dan pengalaman budaya tradisional Jepang.</p>
+      </article>
+      <article>
+        <h2>Rome</h2>
+        <p>Menjelajahi bangunan bersejarah, keindahan arsitektur, serta kuliner khas Italia yang lezat.</p>
+      </article>
+      <article>
+        <h2>Islandia</h2>
+        <p>Petualangan alam dengan pemandangan glasial, air terjun megah, dan langit utara yang memukau.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Travel Horizon &copy; 2026. Temukan destinasi favoritmu dan mulai perjalanan sekarang.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
